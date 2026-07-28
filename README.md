@@ -16,11 +16,12 @@ This port carries over a couple of personal adjustments from my Neovim config:
 - **Comments are italic.** hubbamax.nvim leaves `Comment` upright; this follows the more
   common Zed convention instead. Doc comments are a step brighter (`#8a8a8a`) than regular
   comments.
-- **Layered chrome.** Title bar, tab bar, status bar, and panels sit one notch darker
-  (`#171717`) than the editor (`#1c1c1c`), so the editor reads as the lit surface and the
-  active tab fuses with it.
-- **Matching brackets** highlight with hubbamax.nvim's `MatchParen` magenta (`#ff00af`, at
-  low alpha) instead of a grey tint.
+- **Layered chrome, no divider lines.** Title bar, tab bar, status bar, and panels sit one
+  notch darker (`#171717`) than the editor (`#1c1c1c`); regions separate by depth alone —
+  borders match the chrome, so there are no hard separator lines. The active tab fuses with
+  the editor surface.
+- **Matching brackets** highlight with the keyword purple (`#af87af`, at low alpha) instead
+  of a grey tint.
 
 ## Vim mode
 
