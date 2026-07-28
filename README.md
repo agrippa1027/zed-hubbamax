@@ -10,10 +10,17 @@ Low-saturation, easy on the eyes, with a `#1c1c1c` background and a muted accent
 
 This port carries over a couple of personal adjustments from my Neovim config:
 
-- **Variables and brackets** use the plain foreground (`#bcbcbc`) instead of cyan, so only
-  the more meaningful tokens (keywords, types, strings, constants) carry color.
+- **Variables** use the plain foreground (`#bcbcbc`) instead of cyan, and **punctuation and
+  brackets** are dimmed to muted grey (`#9e9e9e`), so only the more meaningful tokens
+  (keywords, types, strings, constants) carry color.
 - **Comments are italic.** hubbamax.nvim leaves `Comment` upright; this follows the more
-  common Zed convention instead.
+  common Zed convention instead. Doc comments are a step brighter (`#8a8a8a`) than regular
+  comments.
+- **Layered chrome.** Title bar, tab bar, status bar, and panels sit one notch darker
+  (`#171717`) than the editor (`#1c1c1c`), so the editor reads as the lit surface and the
+  active tab fuses with it.
+- **Matching brackets** highlight with hubbamax.nvim's `MatchParen` magenta (`#ff00af`, at
+  low alpha) instead of a grey tint.
 
 ## Vim mode
 
