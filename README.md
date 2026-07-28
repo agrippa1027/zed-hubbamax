@@ -3,7 +3,8 @@
 A dark [Zed](https://zed.dev) theme based on Vim's **habamax**, ported from
 [`alexpasmantier/hubbamax.nvim`](https://github.com/alexpasmantier/hubbamax.nvim).
 
-Low-saturation, easy on the eyes, with a `#1c1c1c` background and a muted accent palette
+Low-saturation, easy on the eyes, with a `#161616` background (one notch darker than the
+nvim original's `#1c1c1c`) and a muted accent palette
 (green strings, purple keywords, blue types, pink constants, cyan functions).
 
 ## Personal tweaks
@@ -17,7 +18,7 @@ This port carries over a couple of personal adjustments from my Neovim config:
   common Zed convention instead. Doc comments are a step brighter (`#8a8a8a`) than regular
   comments.
 - **Layered chrome, no divider lines.** Title bar, tab bar, status bar, and panels sit one
-  notch darker (`#171717`) than the editor (`#1c1c1c`); regions separate by depth alone —
+  notch darker (`#111111`) than the editor (`#161616`); regions separate by depth alone —
   borders match the chrome, so there are no hard separator lines. The active tab fuses with
   the editor surface.
 - **Matching brackets** highlight with the keyword purple (`#af87af`, at low alpha) instead
