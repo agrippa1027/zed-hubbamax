@@ -3,8 +3,7 @@
 A dark [Zed](https://zed.dev) theme based on Vim's **habamax**, ported from
 [`alexpasmantier/hubbamax.nvim`](https://github.com/alexpasmantier/hubbamax.nvim).
 
-Low-saturation, easy on the eyes, with a `#161616` background (one notch darker than the
-nvim original's `#1c1c1c`) and a muted accent palette
+Low-saturation, easy on the eyes, with the upstream `#1c1c1c` background and a muted accent palette
 (green strings, purple keywords, blue types, pink constants, cyan functions).
 
 ## Personal tweaks
@@ -17,10 +16,19 @@ This port carries over a couple of personal adjustments from my Neovim config:
 - **Comments are italic.** hubbamax.nvim leaves `Comment` upright; this follows the more
   common Zed convention instead. Doc comments are a step brighter (`#8a8a8a`) than regular
   comments.
-- **Layered chrome, no divider lines.** Title bar, tab bar, status bar, and panels sit one
-  notch darker (`#111111`) than the editor (`#161616`); regions separate by depth alone —
-  borders match the chrome, so there are no hard separator lines. The active tab fuses with
-  the editor surface.
+- **Upstream Hubbamax surface ladder.** The editor uses the original `#1c1c1c` base, panels
+  and inactive tabs rise to `#262626`, overlays and the status bar use `#303030`, and the
+  active tab uses a dark purple `#413941`. Blue, cyan, and purple interaction accents add
+  color without changing the syntax palette.
+- **Clear workspace hierarchy.** Active labels use the standard `#bcbcbc` foreground, metadata
+  uses a restrained cyan-gray `#8a9e9e`, primary icons use light cyan, secondary icons recede
+  to `#767676`, and accent icons use purple. Git icons switch naturally between green, gold,
+  and red as repository state changes.
+- **Semantic accent surfaces.** Neutral controls start at `#262626` and use translucent hover
+  and pressed layers that adapt to their surface, while `#303030` and `#3a3a3a` define the
+  divider and border hierarchy. Selected controls and editor selections use restrained purple,
+  keyboard focus stays blue, drop targets remain cyan, and semantic states use low-alpha
+  Hubbamax colors behind their text, echoing the Vim indicators without competing with code.
 - **Matching brackets** highlight with the keyword purple (`#af87af`, at low alpha) instead
   of a grey tint.
 
