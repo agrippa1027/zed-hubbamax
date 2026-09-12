@@ -6,6 +6,9 @@ A dark [Zed](https://zed.dev) theme based on Vim's **habamax**, ported from
 Low-saturation, easy on the eyes, with the upstream `#1c1c1c` background and a muted accent palette
 (green strings, purple keywords, blue types, pink constants, cyan functions).
 
+<img width="2549" height="1397" alt="Theme screenshot" src="https://github.com/user-attachments/assets/e28609f1-e607-4f62-b417-f608ec69328e" />
+
+
 ## Personal tweaks
 
 This port carries over a couple of personal adjustments from my Neovim config:
