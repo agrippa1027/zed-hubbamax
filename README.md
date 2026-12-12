@@ -3,48 +3,24 @@
 A dark [Zed](https://zed.dev) theme based on Vim's **habamax**, ported from
 [`alexpasmantier/hubbamax.nvim`](https://github.com/alexpasmantier/hubbamax.nvim).
 
-Low-saturation, easy on the eyes, with the upstream `#1c1c1c` background and a muted accent palette
-(green strings, purple keywords, blue types, pink constants, cyan functions).
+A muted palette on a charcoal `#1c1c1c` background, with green strings, purple keywords,
+blue types, pink constants, and cyan functions.
 
-## Theme details
+![Hubbamax 0.4.0 in Zed showing TypeScript syntax, the project panel, and the active tab](docs/images/hubbamax-zed.webp)
 
-- **Syntax** keeps variables neutral and gives properties a cool gray tint so cyan function
-  calls stand out in method chains. Parameters use a muted sand color. Operators, punctuation,
-  and brackets share the same gray (`#9e9e9e`).
-- **Comments** are italic, with a lighter gray for documentation (`#9e9e9e`) than for regular
-  comments (`#888888`). Markdown headings use bold gold and strong emphasis uses semibold
-  light gray.
-- **Workspace** panels, inactive tabs, and the title bar sit slightly darker (`#181818`) than
-  the editor (`#1c1c1c`). The status bar uses `#202020` and popups use `#282828`. A purple
-  tint marks the active tab (`#302a30`) and cursor line (`#252225`).
-- **Highlights** use purple for selections and matching brackets, blue for keyboard focus,
-  and cyan for references and search matches. Writes use a stronger cyan tint than reads.
-  The current search result and Vim yanks use orange.
-- **Diagnostics and diffs** use coral for errors, muted red for deletions, and gray-green for
-  inline hints. The terminal keeps the editor background and uses lighter shades for dim
-  ANSI text.
+## What's new in 0.4.0
 
-## Vim mode
-
-With Zed's Vim mode enabled, the status bar mode indicator is colored per mode, matching
-hubbamax.nvim's [lualine theme](https://github.com/alexpasmantier/hubbamax.nvim/blob/main/lua/lualine/themes/hubbamax.lua):
-
-| Mode | Color |
-| --- | --- |
-| Normal | grey `#9e9e9e` |
-| Insert | green `#5faf5f` |
-| Visual / Visual Line / Visual Block | purple `#af87af` |
-| Replace | red `#af5f5f` |
-
-Yank highlights flash orange `#ffaf5f`, matching the colorscheme's `IncSearch`.
-
-The editor cursor itself is a single color (`#dadada`, the normal-mode color) — Zed exposes
-one cursor color, not one per mode.
-
-## Gallery
-
-<img width="2561" height="1440" alt="Screenshot" src="https://github.com/user-attachments/assets/96bc8001-56aa-4472-bfb9-70f043c1a382" />
-
+- **Syntax** uses cool gray for properties, muted sand for parameters, and gray for operators
+  and punctuation. Cyan calls stand out in method chains.
+- **Comments and line numbers** are brighter. Doc comments use a lighter shade of gray, and
+  both comment styles stay italic.
+- **Workspace** panels and inactive tabs sit slightly darker than the editor. Popups sit on
+  a lighter surface, and muted purple marks the active tab and cursor line.
+- **Interactions** use purple for selections and matching brackets, cyan for references and
+  search matches, blue for keyboard focus, and orange for the current search result.
+- **Terminal and diagnostics** use brighter dim ANSI colors, clearer reds for errors and
+  deletions, and lighter inline hints.
+- **Markdown** separates bold gold headings from light gray semibold emphasis.
 
 ## Install
 
@@ -56,16 +32,31 @@ one cursor color, not one per mode.
 
 ### As a dev extension (local)
 
-1. Clone/keep this folder somewhere on disk.
+1. Clone this repository.
 2. In Zed, open the command palette and run **`zed: install dev extension`**.
 3. Select this directory.
 4. Open the theme picker (`cmd-k cmd-t`) and choose **Hubbamax**.
 
-To activate it in `settings.json` (Hubbamax is a dark-only theme):
+You can also select Hubbamax in Zed's `settings.json`. Hubbamax is a dark theme.
 
 ```json
-"theme": "Hubbamax"
+{
+  "theme": "Hubbamax"
+}
 ```
+
+## Vim mode
+
+The status bar uses the mode colors from [hubbamax.nvim's lualine theme](https://github.com/alexpasmantier/hubbamax.nvim/blob/main/lua/lualine/themes/hubbamax.lua).
+
+| Mode | Color |
+| --- | --- |
+| Normal | Gray `#9e9e9e` |
+| Insert | Green `#5faf5f` |
+| Visual, Visual Line, and Visual Block | Purple `#af87af` |
+| Replace | Red `#af5f5f` |
+
+Yanks flash orange `#ffaf5f`, and the cursor uses `#dadada` in every mode.
 
 ## Credits
 
