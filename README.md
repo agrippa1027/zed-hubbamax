@@ -6,32 +6,23 @@ A dark [Zed](https://zed.dev) theme based on Vim's **habamax**, ported from
 Low-saturation, easy on the eyes, with the upstream `#1c1c1c` background and a muted accent palette
 (green strings, purple keywords, blue types, pink constants, cyan functions).
 
+## Theme details
 
-## Personal tweaks
-
-This port carries over a couple of personal adjustments from my Neovim config:
-
-- **Variables** use the plain foreground (`#bcbcbc`) instead of cyan, and **punctuation and
-  brackets** are dimmed to muted grey (`#9e9e9e`), so only the more meaningful tokens
-  (keywords, types, strings, constants) carry color.
-- **Comments are italic.** hubbamax.nvim leaves `Comment` upright; this follows the more
-  common Zed convention instead. Doc comments are a step brighter (`#8a8a8a`) than regular
-  comments.
-- **Upstream Hubbamax surface ladder.** The editor uses the original `#1c1c1c` base, panels
-  and inactive tabs rise to `#262626`, overlays and the status bar use `#303030`, and the
-  active tab uses a dark purple `#413941`. Blue, cyan, and purple interaction accents add
-  color without changing the syntax palette.
-- **Clear workspace hierarchy.** Active labels use the standard `#bcbcbc` foreground, metadata
-  uses a restrained cyan-gray `#8a9e9e`, primary icons use light cyan, secondary icons recede
-  to `#767676`, and accent icons use purple. Git icons switch naturally between green, gold,
-  and red as repository state changes.
-- **Semantic accent surfaces.** Neutral controls start at `#262626` and use translucent hover
-  and pressed layers that adapt to their surface, while `#303030` and `#3a3a3a` define the
-  divider and border hierarchy. Selected controls and editor selections use restrained purple,
-  keyboard focus stays blue, drop targets remain cyan, and semantic states use low-alpha
-  Hubbamax colors behind their text, echoing the Vim indicators without competing with code.
-- **Matching brackets** highlight with the keyword purple (`#af87af`, at low alpha) instead
-  of a grey tint.
+- **Syntax** keeps variables neutral and gives properties a cool gray tint so cyan function
+  calls stand out in method chains. Parameters use a muted sand color. Operators, punctuation,
+  and brackets share the same gray (`#9e9e9e`).
+- **Comments** are italic, with a lighter gray for documentation (`#9e9e9e`) than for regular
+  comments (`#888888`). Markdown headings use bold gold and strong emphasis uses semibold
+  light gray.
+- **Workspace** panels, inactive tabs, and the title bar sit slightly darker (`#181818`) than
+  the editor (`#1c1c1c`). The status bar uses `#202020` and popups use `#282828`. A purple
+  tint marks the active tab (`#302a30`) and cursor line (`#252225`).
+- **Highlights** use purple for selections and matching brackets, blue for keyboard focus,
+  and cyan for references and search matches. Writes use a stronger cyan tint than reads.
+  The current search result and Vim yanks use orange.
+- **Diagnostics and diffs** use coral for errors, muted red for deletions, and gray-green for
+  inline hints. The terminal keeps the editor background and uses lighter shades for dim
+  ANSI text.
 
 ## Vim mode
 
